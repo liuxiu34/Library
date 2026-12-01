@@ -1,0 +1,10 @@
+These anime VRM models (male_hoodie.vrm, male_uniform.vrm, female_casual.vrm,
+female_sporty.vrm, female_uniform.vrm, female_twintail.vrm, and the hair donor
+female_longhair.vrm) are texture- and trouser-adapted derivatives of VRoid Beta
+CC0 sample models (HairSample_Male, Sakurada_Fumiriya, Victoria_Rubin, Vita,
+Sendagaya_Shibu, Sendagaya_Shino, HairSample_Female) released under CC0 1.0
+Universal Public Domain Dedication.
+
+The humanoid idle, walking, and sitting animation library (reading-animations.glb)
+is a pruned subset of Quaternius Universal Animation Library (CC0 1.0), retargeted
+using an MIT-licensed Three.js/VRM quaternion retargeter adapted from norio/vrm-game-starter.

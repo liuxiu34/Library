@@ -1,0 +1,8 @@
+node_modules
+dist
+.cloudflare
+local-vault
+*.log
+__pycache__/
+*.pyc
+*.tsbuildinfo

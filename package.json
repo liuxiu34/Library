@@ -1,0 +1,34 @@
+{
+  "name": "online-3d-reading-room",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:client": "vite",
+    "dev:ws": "node server/ws-server.mjs",
+    "build": "tsc -b && vite build",
+    "cf:prepare": "node scripts/cf-prepare.mjs",
+    "cf:deploy": "npm run build && node scripts/cf-prepare.mjs && cf deploy --prebuilt",
+    "client": "node scripts/client.mjs",
+    "preview": "node server/prod-server.mjs",
+    "online:relay": "node -e \"process.env.ONLINE_RELAY_ONLY='1'; import('./server/prod-server.mjs')\""
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "^3.6.0",
+    "lucide-react": "^1.81.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.187.0",
+    "ws": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/three": "^0.187.0",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.2",
+    "vite": "^6.3.5"
+  }
+}
